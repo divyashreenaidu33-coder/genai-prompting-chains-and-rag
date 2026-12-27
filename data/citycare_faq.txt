@@ -1,0 +1,97 @@
+CITYCARE HOSPITAL – PATIENT AND VISITOR FAQ
+Last updated: October 2026
+
+1. APPOINTMENTS
+
+Q: How do I book an appointment?
+A: Book online through the CityCare patient portal or the CityCare mobile app, or call the appointment desk at 1800-123-456 between 7 AM and 9 PM, Monday to Saturday. Walk-in consultations are available in General Medicine from 8 AM to 12 noon.
+
+Q: Can I choose my doctor?
+A: Yes. The portal shows each doctor's specialty, languages spoken and next available slot. If your preferred doctor is fully booked, you can join the waiting list and you will get an SMS when a slot opens.
+
+Q: How do I cancel or reschedule?
+A: Use the portal or app up to 4 hours before the appointment. Cancellations made less than 4 hours before, or missed appointments, are charged a fee of Rs. 200, which is added to your next bill.
+
+Q: How early should I arrive?
+A: Arrive 15 minutes early for a follow-up visit and 30 minutes early for a first visit, so the front desk can register you. Bring a photo ID, your insurance card and any previous reports.
+
+Q: Do you offer video consultations?
+A: Yes. Telemedicine consultations are available for follow-up visits in General Medicine, Endocrinology, Dermatology and Psychiatry. Book them in the portal and choose "Video visit". The link is sent 15 minutes before the start time. First visits must be in person.
+
+2. VISITING THE HOSPITAL
+
+Q: What are the visiting hours?
+A: General wards: 11 AM to 1 PM and 5 PM to 8 PM. Private rooms: 10 AM to 8 PM. Intensive care units: two visitors at a time, for 15 minutes, at 12 noon and 6 PM only.
+
+Q: How many visitors are allowed?
+A: Two visitors per patient at a time in wards. Children under 12 are not allowed in intensive care units. One attendant may stay overnight with patients in private rooms and paediatric wards.
+
+Q: Is parking available?
+A: Free parking for patients and visitors is in Basement 1 and Basement 2. Valet parking is available at the main entrance from 7 AM to 10 PM for Rs. 100. Two-wheeler parking is next to Gate 3.
+
+Q: Is food available for visitors?
+A: The cafeteria on the ground floor is open from 7 AM to 10 PM. Outside food is not allowed in intensive care units.
+
+3. EMERGENCIES
+
+Q: What should I do in an emergency?
+A: Call the CityCare emergency line 1066 or come directly to the Emergency Department at Gate 1, which is open 24 hours a day, 7 days a week. Do not use the patient portal or this chatbot for emergencies.
+
+Q: Do you have an ambulance service?
+A: Yes. Call 1066. Ambulances with a paramedic are available 24 hours a day within 25 km of the hospital.
+
+4. LAB TESTS AND REPORTS
+
+Q: Do I need to fast before a blood test?
+A: Fasting for 10 to 12 hours is needed for fasting blood sugar and lipid profile tests. Water is allowed. For all other tests, follow the instructions on your test slip or ask the lab reception.
+
+Q: When are the sample collection hours?
+A: The lab collects samples from 7 AM to 7 PM every day, including Sundays. Home sample collection can be booked in the app for a fee of Rs. 150.
+
+Q: When will my report be ready?
+A: Most blood test reports are ready in the patient portal within 24 hours. Culture reports take 48 to 72 hours. Scan reports (X-ray, CT, MRI) are ready within 24 hours; the images can be collected on a CD from the Radiology desk.
+
+Q: Can someone else collect my report?
+A: Yes, with a signed authorisation letter from you and a photo ID of the person collecting it.
+
+5. BILLING AND INSURANCE
+
+Q: Which payment methods do you accept?
+A: Cash, debit and credit cards, UPI and net banking. Cheques are not accepted.
+
+Q: Do you offer cashless insurance?
+A: Yes. CityCare is empanelled with most major health insurers and third-party administrators. For a planned admission, submit the pre-authorisation form at the Insurance desk at least 3 working days before admission. For emergency admissions, the Insurance desk starts the request within 2 hours of admission.
+
+Q: What is not covered by insurance?
+A: This depends on your policy. Items such as registration charges, food for attendants, toiletries and non-medical items are usually not covered and are paid by the patient at discharge.
+
+Q: How do I get an itemised bill?
+A: Ask the Billing desk on the ground floor, or download it from the portal under "Bills and payments" within 24 hours of discharge.
+
+Q: How long does a refund take?
+A: Refunds for advance deposits are processed within 7 working days to the original payment method.
+
+6. PHARMACY
+
+Q: Is the pharmacy open at night?
+A: The main pharmacy near Gate 1 is open 24 hours a day. The outpatient pharmacy on the first floor is open from 8 AM to 9 PM.
+
+Q: Can I get medicines delivered?
+A: Yes. Repeat prescriptions issued by CityCare doctors can be ordered in the app and are delivered within 24 hours inside the city limits. Delivery is free for orders above Rs. 500.
+
+7. MEDICAL RECORDS
+
+Q: How do I get a copy of my medical records?
+A: Submit the records request form at the Medical Records desk or in the portal. Copies are ready within 5 working days. A fee of Rs. 300 applies for a full case file.
+
+Q: How long does CityCare keep my records?
+A: Inpatient records are kept for at least 10 years. Outpatient records are kept for at least 5 years.
+
+8. FEEDBACK AND COMPLAINTS
+
+Q: How do I give feedback or raise a complaint?
+A: Use the feedback form in the portal, write to feedback@citycare.example, or speak to the Patient Relations Officer at the main reception. Every complaint gets a reference number and a reply within 3 working days.
+
+9. WHAT THIS FAQ DOES NOT COVER
+
+This FAQ does not give medical advice, diagnoses or doctor fees for individual consultations. For questions about your treatment, speak to your doctor. For consultation fees, call the appointment desk.

@@ -1,0 +1,54 @@
+PHYSICIAN CLINICAL NOTE
+
+Patient ID: P-10245
+Age: 58 Years
+Gender: Male
+
+Chief Complaint:
+Persistent cough, fever, fatigue, and shortness of breath for the past 7 days.
+
+History of Present Illness:
+The patient reports a productive cough with yellowish sputum for one week. He also complains of intermittent fever, fatigue, mild chest discomfort while coughing, and shortness of breath during physical activity. No history of recent travel. No known exposure to tuberculosis.
+
+Past Medical History:
+
+* Hypertension
+* Type 2 Diabetes Mellitus
+
+Current Medications:
+
+* Metformin 500 mg twice daily
+* Amlodipine 5 mg once daily
+
+Vital Signs:
+
+* Temperature: 101.2°F
+* Blood Pressure: 142/90 mmHg
+* Heart Rate: 96 bpm
+* Respiratory Rate: 22 breaths/min
+* Oxygen Saturation: 93% on room air
+
+Physical Examination:
+
+* Mild respiratory distress observed
+* Crackles heard in the right lower lung field
+* No peripheral edema
+
+Investigations:
+
+* Chest X-ray shows right lower lobe infiltrates
+* CBC indicates elevated white blood cell count
+
+Assessment:
+Community-Acquired Pneumonia
+
+Plan:
+
+* Azithromycin 500 mg orally once daily for 3 days
+* Increase fluid intake
+* Rest at home
+* Follow-up after 5 days or earlier if symptoms worsen
+* Monitor oxygen saturation
+
+Physician Notes:
+Patient educated regarding medication adherence and warning signs such as worsening breathlessness, persistent fever, or chest pain.

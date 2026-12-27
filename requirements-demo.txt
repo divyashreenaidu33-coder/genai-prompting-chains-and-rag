@@ -1,0 +1,3 @@
+# Only for demo_m4_contextual_embeddings.py (BERT). Large download: run after class.
+torch
+transformers

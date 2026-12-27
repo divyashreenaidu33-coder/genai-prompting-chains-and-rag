@@ -1,0 +1,9 @@
+claim_id,member_id,plan,service,amount_inr,status,reason
+CL-1001,M1001,Gold,MRI knee,8500,Approved,
+CL-1002,M1002,Silver,Physiotherapy session,1200,Approved,
+CL-1003,M1002,Silver,Dental cleaning,1500,Rejected,Dental not covered on Silver plan
+CL-1004,M1003,Bronze,Blood tests panel,2200,Approved,
+CL-1005,M1001,Gold,Knee arthroscopy,145000,Pending,Pre-authorisation under review
+CL-1006,M1004,Silver,Emergency room visit,18000,Approved,
+CL-1007,M1003,Bronze,Cataract surgery,52000,Rejected,Waiting period of 24 months not completed
+CL-1008,M1002,Silver,Hospital stay 2 days,36000,Approved,
